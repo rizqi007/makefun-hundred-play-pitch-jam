@@ -1,0 +1,7 @@
+# The Hundred-Play Pitch Jam
+
+[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rizqi007/makefun-hundred-play-pitch-jam/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rizqi007/makefun-hundred-play-pitch-jam/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+
+A small, self-contained Python program that writes one original four-line game pitch to a text file: a name, a one-sentence hook, the core loop of the first thirty seconds, and why every run plays differently. Running it produces the [competition entry](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd) in `/output/entry.txt`, ready to be judged on replayability first, then originality, clarity and buildability. The program uses only the Python standard library, performs no network access, and reads no other files.
